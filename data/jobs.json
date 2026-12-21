@@ -8520,5 +8520,61 @@
       "Location matches"
     ],
     "firstSeen": "2026-12-19T09:00:39.104Z"
+  },
+  {
+    "title": "Senior Marketing Executive",
+    "company": "Profile Solution",
+    "location": "Mumbai, Maharashtra, India",
+    "description": "",
+    "url": "https://in.linkedin.com/jobs/view/senior-marketing-executive-at-profile-solution-4502850698",
+    "source": "LinkedIn",
+    "score": 50,
+    "reasons": [
+      "Title matches \"marketing executive\"",
+      "Location matches"
+    ],
+    "firstSeen": "2026-12-21T10:17:25.411Z"
+  },
+  {
+    "title": "Marketing Executive",
+    "company": "OpenHire",
+    "location": "Mumbai, Maharashtra, India",
+    "description": "",
+    "url": "https://in.linkedin.com/jobs/view/marketing-executive-at-openhire-4503397752",
+    "source": "LinkedIn",
+    "score": 50,
+    "reasons": [
+      "Title matches \"marketing executive\"",
+      "Location matches"
+    ],
+    "firstSeen": "2026-12-21T10:17:25.411Z"
+  },
+  {
+    "title": "Performance Marketing Executive",
+    "company": "Barbour SA",
+    "location": "Mumbai, Maharashtra, India",
+    "description": "",
+    "url": "https://in.linkedin.com/jobs/view/performance-marketing-executive-at-barbour-sa-4504358188",
+    "source": "LinkedIn",
+    "score": 50,
+    "reasons": [
+      "Title matches \"marketing executive\"",
+      "Location matches"
+    ],
+    "firstSeen": "2026-12-21T10:17:25.411Z"
+  },
+  {
+    "title": "Marketing Executive (Dental Background)",
+    "company": "Indian Dental Association (H.O.)",
+    "location": "Mumbai, Maharashtra, India",
+    "description": "",
+    "url": "https://in.linkedin.com/jobs/view/marketing-executive-dental-background-at-indian-dental-association-h-o-4502851272",
+    "source": "LinkedIn",
+    "score": 50,
+    "reasons": [
+      "Title matches \"marketing executive\"",
+      "Location matches"
+    ],
+    "firstSeen": "2026-12-21T10:17:25.411Z"
   }
 ]
